@@ -41,6 +41,40 @@ streamlit run app.py
 
 The commands above assume a Windows environment with `bash.exe` available. Adjust activation commands if you use a different shell.
 
+## Screenshots
+
+Below are a few screenshots that illustrate the app UI, predictions, and model evaluation results.
+
+### App UI
+
+![App start screen](./screenshots/start-point.png)
+
+### Sample Prediction
+
+![Sample prediction view](./screenshots/sample-Pred.png)
+
+### Fresh vs Rotten Examples
+
+![Fresh example](./screenshots/fresh.png)
+
+![Rotten example](./screenshots/rotten.png)
+
+### Training and Evaluation
+
+Confusion Matrix:
+
+![Confusion matrix](./screenshots/Con-Matrix.png)
+
+Before vs After Fine-Tuning:
+
+![Before fine-tuning](./screenshots/B-fineTuned.png)
+
+![After fine-tuning](./screenshots/After-Fine-Tuned.png)
+
+Model Performance Comparison:
+
+![Model comparison chart](./screenshots/Comparison.png)
+
 ## Notes
 
 - Run Fruit_Freshness_Classifier.ipynb before launching the Streamlit app to generate the model files in the `models/` folder.
